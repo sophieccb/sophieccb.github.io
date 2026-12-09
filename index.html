@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sophie — Product Designer</title>
+  <meta name="description" content="Sophie is a product designer with experience in games, AI tools, logistics, and non-profits.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_downward,headphones,menu_book,sports_esports&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=24">
+</head>
+<body>
+
+  <!-- Pencil texture used by the hand-drawn underlines -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="pencil" x="-5%" y="-50%" width="110%" height="200%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="wobble" />
+      <feTurbulence type="fractalNoise" baseFrequency="1.8" numOctaves="1" seed="8" result="grain" />
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.25" result="grainAlpha" />
+      <feComposite in="wobble" in2="grainAlpha" operator="in" />
+    </filter>
+  </svg>
+
+  <!-- Top nav -->
+  <nav class="topnav" aria-label="Main">
+    <a href="#home">Home</a><span class="pdot" aria-hidden="true"></span>
+    <a href="#projects">Projects</a><span class="pdot" aria-hidden="true"></span>
+    <a href="#about">About</a><span class="pdot" aria-hidden="true"></span>
+    <a href="#" target="_blank" rel="noopener">Resume<span class="arrow">↗</span></a>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero container" id="home">
+    <div class="hero-text">
+      <h1>Hi, I'm <span class="accent">Sophie</span>. I'm a product designer.</h1>
+      <p class="lead">
+        My goal is to blend
+        <span class="scribble">technology<svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 7.5 C 22 5.5, 48 8.5, 74 6 S 96 6.5, 99 5.5" /><path pathLength="1" d="M5 10 C 30 8.5, 62 10.5, 97 8.5" /></svg></span>
+        with
+        <span class="scribble">humanity<svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 6.5 C 20 8.5, 50 5, 76 7 S 95 6, 99 7" /><path pathLength="1" d="M4 9.5 C 34 10.5, 66 8, 96 10" /></svg></span>
+        through storytelling and design.
+      </p>
+      <p class="lead">I have product experience in games, AI tools, logistics, and non-profits.</p>
+      <p class="meta">
+        <span class="muted">Previously at</span> <a href="https://dathost.net" target="_blank" rel="noopener">DatHost<span class="arrow">↗</span></a> <span class="muted">and</span> <a href="https://www.amazon.com" target="_blank" rel="noopener">Amazon<span class="arrow">↗</span></a><br>
+        <span class="muted">Human-Computer Interaction grad from</span> <a href="https://www.ucl.ac.uk" target="_blank" rel="noopener">UCL<span class="arrow">↗</span></a>
+      </p>
+    </div>
+    <div class="hero-photo sketch photo-frame">
+      <img src="images/sophie.webp" alt="Sophie" width="800" height="800">
+    </div>
+    <a class="scroll-hint" href="#projects">
+      Scroll to see more
+      <span class="material-symbols-rounded" aria-hidden="true">arrow_downward</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- Projects -->
+    <section class="projects container" id="projects">
+      <a class="project sketch reveal drafty" href="draftana.html">
+        <div class="project-image"><img class="contain" src="images/draftana/mockup-inbox.webp" alt="Draftana open on a laptop, showing the support inbox sorted by priority" width="1600" height="1200" loading="lazy"></div>
+        <div class="project-text">
+          <h2>AI support agent tool<span class="arrow">↗</span></h2>
+          <p class="company">Draftana (DatHost)</p>
+          <p class="desc">Answer support tickets with lightning speed.</p>
+        </div>
+      </a>
+
+      <a class="project sketch reveal duty" href="dutydeclared.html">
+        <div class="project-image"><img class="contain" src="images/dutydeclared/mockup.webp" alt="The platform open on a laptop, showing the dashboard" width="1530" height="1299" loading="lazy"></div>
+        <div class="project-text">
+          <h2>Cross-border trading platform<span class="arrow">↗</span></h2>
+          <p class="company">DutyDeclared</p>
+          <p class="desc">Revolutionising cross-border trade forever—designed the platform itself.</p>
+        </div>
+      </a>
+
+      <a class="project sketch reveal ziggy" href="ziggureats.html">
+        <div class="project-image"><img class="contain" src="images/ziggureats/mockup.webp" alt="Ziggureats app on three phones" width="1600" height="1195" loading="lazy"></div>
+        <div class="project-text">
+          <h2>Food waste reduction app<span class="arrow">↗</span></h2>
+          <p class="company">Ziggureats</p>
+          <p class="desc">Helping UEA students cut down on food waste. Won the final year prize.</p>
+        </div>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="about container" id="about">
+      <div class="about-intro reveal">
+        <div class="about-text">
+          <h2>Hello again!</h2>
+          <p>I'm always looking for opportunities to create, evaluate, and implement joyful interfaces. Feel free to connect with me on <a href="#" target="_blank" rel="noopener">LinkedIn<span class="arrow">↗</span></a> or reach out over <a href="#" target="_blank" rel="noopener">email<span class="arrow">↗</span></a>! You can also find my full resume <a href="#" target="_blank" rel="noopener">here<span class="arrow">↗</span></a>.</p>
+          <p>In my free time, you can usually find me playing video games, illustrating, or rock climbing. I also love contemporary fiction and learning languages (Brazilian Portuguese, German, and Bulgarian).</p>
+        </div>
+      </div>
+
+      <div class="now reveal">
+        <div class="now-card sketch">
+          <h3><span class="material-symbols-rounded" aria-hidden="true">sports_esports</span>I'm playing</h3>
+          <ul>
+            <li>TLoZ: Ocarina of Time</li>
+            <li>League of Legends</li>
+            <li>Stardew Valley</li>
+          </ul>
+        </div>
+        <div class="now-card sketch">
+          <h3><span class="material-symbols-rounded" aria-hidden="true">menu_book</span>I'm reading</h3>
+          <ul>
+            <li>Flowers for Algernon</li>
+            <li>The Secret History</li>
+            <li>Normal People</li>
+          </ul>
+        </div>
+        <div class="now-card sketch">
+          <h3><span class="material-symbols-rounded" aria-hidden="true">headphones</span>I'm listening to</h3>
+          <ul>
+            <li>The Strokes</li>
+            <li>Fleetwood Mac</li>
+            <li>Daft Punk</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="timeline container reveal" id="experience">
+      <h2 class="section-title">Experience</h2>
+      <div class="entries">
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Product Designer</h3>
+            <span class="duration">2 yrs 10 mos</span>
+          </div>
+          <p class="muted">DatHost <span class="pdot" aria-hidden="true"></span> Full-time</p>
+          <p class="muted">Zürich and Stockholm <span class="pdot" aria-hidden="true"></span> Remote</p>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Specialist</h3>
+            <span class="duration">1 yr 2 mos (total)</span>
+          </div>
+          <p class="muted">Apple <span class="pdot" aria-hidden="true"></span> Part-time</p>
+          <p class="muted">England, United Kingdom</p>
+          <p class="entry-desc">Seasonal and permanent part-time roles.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Associate Tutor</h3>
+            <span class="duration">3 mos</span>
+          </div>
+          <p class="muted">University of East Anglia <span class="pdot" aria-hidden="true"></span> Part-time</p>
+          <p class="muted">England, United Kingdom</p>
+          <p class="entry-desc">Human-Computer Interaction + Systems Design</p>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Business Intelligence Engineer</h3>
+            <span class="duration">7 mos</span>
+          </div>
+          <p class="muted">Amazon <span class="pdot" aria-hidden="true"></span> Internship</p>
+          <p class="muted">Luxembourg, Luxembourg</p>
+          <p class="entry-desc">Change Management for Network Engineering</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="timeline container reveal" id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="entries">
+        <div class="entry">
+          <div class="entry-head">
+            <h3>University College London (UCL)</h3>
+          </div>
+          <p class="muted">M.S. Human-Computer Interaction</p>
+          <p class="entry-desc">Dissertation: <em>Questing for Knowledge? A Mixed-Methods Analysis on Game Wikipedias and their Impact on Player Experience</em> (graded 78%, first class/distinction)</p>
+          <p class="entry-desc">Rated the No. 1 Human-Computer Interaction course in Europe</p>
+          <p class="entry-desc muted">Grade: 3.8 GPA</p>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <h3>University of East Anglia (UEA)</h3>
+          </div>
+          <p class="muted">B.S. Computer Science and Business</p>
+          <p class="entry-desc">Final year project: <em>Food wastage reduction app</em> (graded 82%, first class/distinction)</p>
+          <p class="entry-desc">Awarded the final year prize for distinguished performance and best project grade in my cohort</p>
+          <p class="entry-desc muted">Grade: 4.0 GPA</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p id="date"></p>
+    <p id="time"></p>
+  </footer>
+
+  <script src="site.js?v=3"></script>
+</body>
+</html>

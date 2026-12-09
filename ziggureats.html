@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ziggureats — Sophie</title>
+  <meta name="description" content="Ziggureats: a hub for UEA students to reduce food waste. Final year prize winner.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=checklist,co_present,counter_3,description,groups,image,psychology,remove,school,sentiment_dissatisfied,sentiment_neutral,sentiment_satisfied,smartphone,trophy&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=24">
+</head>
+<body class="case ziggy">
+
+  <!-- Pencil texture used by the hand-drawn lines -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="pencil" x="-5%" y="-50%" width="110%" height="200%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="wobble" />
+      <feTurbulence type="fractalNoise" baseFrequency="1.8" numOctaves="1" seed="8" result="grain" />
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.25" result="grainAlpha" />
+      <feComposite in="wobble" in2="grainAlpha" operator="in" />
+    </filter>
+  </svg>
+
+  <!-- Top nav -->
+  <nav class="topnav" aria-label="Main">
+    <a href="index.html#home">Home</a><span class="pdot" aria-hidden="true"></span>
+    <a href="index.html#projects">Projects</a><span class="pdot" aria-hidden="true"></span>
+    <a href="index.html#about">About</a><span class="pdot" aria-hidden="true"></span>
+    <a href="#" target="_blank" rel="noopener">Resume<span class="arrow">↗</span></a>
+  </nav>
+
+  <div class="cs container">
+
+    <!-- Side tab: jump to each section -->
+    <aside class="cs-side" aria-label="Sections">
+      <a class="cs-back" href="index.html#projects">← All projects</a>
+      <ol class="cs-toc">
+        <li><a href="#overview"><span class="pdot" aria-hidden="true"></span>Overview</a></li>
+        <li><a href="#brief"><span class="pdot" aria-hidden="true"></span>Project brief</a></li>
+        <li><a href="#empathise"><span class="pdot" aria-hidden="true"></span>Empathise</a></li>
+        <li><a href="#personas"><span class="pdot" aria-hidden="true"></span>Personas</a></li>
+        <li><a href="#competitors"><span class="pdot" aria-hidden="true"></span>Competitors</a></li>
+        <li><a href="#sitemap"><span class="pdot" aria-hidden="true"></span>Sitemap</a></li>
+        <li><a href="#sketches"><span class="pdot" aria-hidden="true"></span>Sketches</a></li>
+        <li><a href="#final"><span class="pdot" aria-hidden="true"></span>Final product</a></li>
+        <li><a href="#results"><span class="pdot" aria-hidden="true"></span>Results</a></li>
+        <li><a href="#reflections"><span class="pdot" aria-hidden="true"></span>Reflections</a></li>
+      </ol>
+    </aside>
+
+    <main class="cs-main">
+
+      <!-- Hero -->
+      <header class="cs-hero" id="overview">
+        <img class="cs-logo" src="images/ziggureats/logo.png" alt="Ziggureats" width="697" height="149">
+        <h1>Helping students cut down on food waste, together.</h1>
+
+        <div class="cs-shot sketch">
+          <img src="images/ziggureats/mockup.webp" alt="Three phones showing the Ziggureats app: adding ingredients, the sign-in screen and the home screen" width="1600" height="1195">
+        </div>
+
+        <dl class="cs-meta">
+          <div><dt>Context</dt><dd>Computer Science and Business degree final project</dd></div>
+          <div><dt>Roles</dt><dd>UX Designer, UX and HCI Researcher</dd></div>
+          <div><dt>Team</dt><dd>Myself</dd></div>
+          <div><dt>Timeline</dt><dd>2023 (1 month)</dd></div>
+        </dl>
+
+        <div class="cs-overview">
+          <div>
+            <p class="cs-label">Problem</p>
+            <p>Lots of food waste apps exist, but most are for people who already care a lot about the environment. So: <em>how can we help students cut down on food waste?</em></p>
+          </div>
+          <div>
+            <p class="cs-label">Solution</p>
+            <p>Ziggureats (a pun on Ziggurats, the uni's <a href="https://en.wikipedia.org/wiki/University_of_East_Anglia" target="_blank" rel="noopener">iconic building<span class="arrow">↗</span></a>): a hub for UEA students to cut food waste together, by tracking their pantry and planning meals around what's at home.</p>
+          </div>
+          <div>
+            <p class="cs-label">Result</p>
+            <p>Won the final year prize for best project and highest grade in the cohort, and pitched it to UEA's School of Environmental Science.</p>
+          </div>
+        </div>
+      </header>
+
+      <!-- 01 Brief -->
+      <section class="cs-section reveal" id="brief">
+        <p class="cs-label">01 Define</p>
+        <h2>Project brief: "Don't Make Me Think!"</h2>
+        <p>My supervisor set four requirements:</p>
+        <div class="cs-cards four">
+          <div class="cs-card sketch">
+            <span class="material-symbols-rounded" aria-hidden="true">description</span>
+            <h3>White papers</h3>
+            <p>Every design choice had to be backed by existing HCI white papers</p>
+          </div>
+          <div class="cs-card sketch">
+            <span class="material-symbols-rounded" aria-hidden="true">counter_3</span>
+            <h3>Three features</h3>
+            <p>Three features, each supported by user research</p>
+          </div>
+          <div class="cs-card sketch">
+            <span class="material-symbols-rounded" aria-hidden="true">psychology</span>
+            <h3>Behaviour change</h3>
+            <p>It had to include some behaviour change</p>
+          </div>
+          <div class="cs-card sketch">
+            <span class="material-symbols-rounded" aria-hidden="true">school</span>
+            <h3>UEA community</h3>
+            <p>It had to benefit the university or its community</p>
+          </div>
+        </div>
+        <p class="cs-note">I'd usually let research pick the focus, but to save time I went straight to food waste.</p>
+      </section>
+
+      <!-- 02 Empathise -->
+      <section class="cs-section reveal" id="empathise">
+        <p class="cs-label">02 Empathise</p>
+        <h2>What do people care about?</h2>
+        <p>My research looked at two things, food waste and behaviour. The questionnaire showed:</p>
+        <div class="cs-stats">
+          <div><strong>83%</strong><p>of participants would use a food waste reduction app</p></div>
+          <div><strong>100%</strong><p>of participants said they do not currently use apps that reduce negative environmental impact</p></div>
+          <div><strong>92%</strong><p>of participants said that their biggest environmental concern is food waste reduction</p></div>
+        </div>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/ziggureats/questionnaire.webp" alt="Sections of the user research questionnaire in Google Forms" width="1600" height="1418" loading="lazy"></div>
+          <figcaption>The user research questionnaire.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Personas -->
+      <section class="cs-section reveal" id="personas">
+        <h2>Personas and scenarios</h2>
+        <p>The research showed three types of people: those who cared about food waste but didn't know where to start, those who didn't care, and those who didn't see how an app could help.</p>
+        <p>I wrote scenarios to see how each might go about their goals and frustrations.</p>
+        <p>Here are Katrina's, as an example.</p>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/ziggureats/persona-katrina.webp" alt="Persona: Katrina, 22, UEA student in Norwich, with her biography, goals, frustrations, personality and skills" width="1600" height="954" loading="lazy"></div>
+          <figcaption>Persona 1: Katrina, 22.</figcaption>
+        </figure>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/ziggureats/scenario-katrina.webp" alt="Katrina's scenario as rows of sticky notes: what she does, questions it raises, and ideas for the app" width="1600" height="890" loading="lazy"></div>
+          <figcaption>Katrina's scenario: what she does, the questions it raises, and ideas to answer them.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Competitors -->
+      <section class="cs-section reveal" id="competitors">
+        <h2>Competitor analysis</h2>
+        <p>Before ideating, I looked at competitors to find gaps and make sure Ziggureats offered something new.</p>
+        <p>I looked at 5 iOS food waste apps, some for food outside the home and some inside.</p>
+
+        <div class="ctable-wrap sketch">
+          <div class="ctable" role="table" aria-label="Competitor analysis">
+            <div class="crow chead" role="row">
+              <span role="columnheader"></span>
+              <span role="columnheader">Too Good To Go</span>
+              <span role="columnheader">Olio</span>
+              <span role="columnheader">Karma</span>
+              <span role="columnheader">NoWaste</span>
+              <span role="columnheader">Kitche</span>
+            </div>
+            <!-- g good · f fine · p poor · n none -->
+            <div class="crow" role="row" data-r="n n n n n"><span role="rowheader">Meal planning</span></div>
+            <div class="crow" role="row" data-r="f g f n n"><span role="rowheader">Social features</span></div>
+            <div class="crow" role="row" data-r="n p n g g"><span role="rowheader">Ingredient tracking</span></div>
+            <div class="crow" role="row" data-r="f n n n g"><span role="rowheader">Recipe finder</span></div>
+            <div class="crow" role="row" data-r="p g p g f"><span role="rowheader">Waste reduction at home</span></div>
+            <div class="crow" role="row" data-r="f g n g n"><span role="rowheader">Encouragement for behaviour change</span></div>
+            <div class="crow" role="row" data-r="g g g g g"><span role="rowheader">Environmental impact</span></div>
+            <div class="crow" role="row" data-r="g g p g g"><span role="rowheader">Understanding of app impact</span></div>
+          </div>
+          <p class="ckey">
+            <span><span class="material-symbols-rounded" aria-hidden="true">sentiment_satisfied</span>Good</span>
+            <span><span class="material-symbols-rounded" aria-hidden="true">sentiment_neutral</span>Fine</span>
+            <span><span class="material-symbols-rounded" aria-hidden="true">sentiment_dissatisfied</span>Poor</span>
+            <span><span class="material-symbols-rounded" aria-hidden="true">remove</span>None</span>
+          </p>
+        </div>
+
+        <p>The main gaps were no meal planning and underused pantry trackers. NoWaste was the closest competitor.</p>
+        <p>Its main problems were a clunky way to add ingredients and no reminders for food about to expire.</p>
+      </section>
+
+      <!-- Sitemap -->
+      <section class="cs-section reveal" id="sitemap">
+        <p class="cs-label">03 Ideate</p>
+        <h2>Sitemap</h2>
+        <p>This showed how the app fits together and how people move through it, and where features could share parts instead of being built from scratch.</p>
+
+        <figure>
+          <div class="cs-shot sketch"><img src="images/ziggureats/sitemap.webp" alt="Sitemap: onboarding, preferences and login lead to Home, which branches into Online, Meal diary, Recipe wizard, Receipt scanner and User settings" width="1600" height="770" loading="lazy"></div>
+        </figure>
+      </section>
+
+      <!-- Sketches -->
+      <section class="cs-section reveal" id="sketches">
+        <p class="cs-label">04 &amp; 05 Prototyping and testing</p>
+        <h2>Sketches and mid-fis</h2>
+        <p>Once I knew the features, I sketched every flow, then got feedback on a second and third round, with changes marked in red.</p>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/ziggureats/lofis.webp" alt="All lo-fi sketches, with feedback marked up in red" width="1128" height="869" loading="lazy"></div>
+          <figcaption>All lo-fis.</figcaption>
+        </figure>
+        <p>Then the same for mid-fis.</p>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/ziggureats/midfis.webp" alt="All mid-fi screens across iterations, with notes on changes" width="822" height="813" loading="lazy"></div>
+          <figcaption>All mid-fis.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Final product -->
+      <section class="cs-section reveal" id="final">
+        <p class="cs-label">06 Deliver</p>
+        <h2>Final product</h2>
+        <h3 class="phones-title">Onboarding</h3>
+        <div class="phones">
+          <figure><img src="images/ziggureats/screen-welcome.webp" alt="Onboarding: welcome screen" width="480" height="982" loading="lazy"><figcaption>Onboarding: welcome.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-difference.webp" alt="Seeing the difference you make screen" width="480" height="982" loading="lazy"><figcaption>Seeing the difference you make.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-online-prefs.webp" alt="UEA online preferences screen" width="480" height="982" loading="lazy"><figcaption>UEA online preferences.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-accessibility.webp" alt="Accessibility settings screen" width="480" height="982" loading="lazy"><figcaption>Accessibility settings.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-all-set.webp" alt="All set screen" width="480" height="982" loading="lazy"><figcaption>All set.</figcaption></figure>
+        </div>
+        <h3 class="phones-title">Planning meals</h3>
+        <div class="phones">
+          <figure><img src="images/ziggureats/screen-home.webp" alt="Home screen" width="480" height="982" loading="lazy"><figcaption>Home.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-meal-diary.webp" alt="Meal diary view screen" width="480" height="982" loading="lazy"><figcaption>Meal diary view.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-recipe.webp" alt="Recipe screen" width="480" height="982" loading="lazy"><figcaption>Recipe.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-recipe-options.webp" alt="Recipe preferences screen" width="480" height="982" loading="lazy"><figcaption>Recipe preferences.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-matched-recipes.webp" alt="Matched recipes screen" width="480" height="982" loading="lazy"><figcaption>Matched recipes.</figcaption></figure>
+        </div>
+        <h3 class="phones-title">Stocking the pantry</h3>
+        <div class="phones">
+          <figure><img src="images/ziggureats/screen-receipt-scanner.webp" alt="Receipt scanner screen" width="480" height="982" loading="lazy"><figcaption>Receipt scanner.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-confirm-items.webp" alt="Confirming scanned items screen" width="480" height="982" loading="lazy"><figcaption>Confirming scanned items.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-add-ingredients.webp" alt="Adding ingredients to pantry screen" width="480" height="982" loading="lazy"><figcaption>Adding ingredients to pantry.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-all-done.webp" alt="Shop added to pantry screen" width="480" height="982" loading="lazy"><figcaption>Shop added to pantry.</figcaption></figure>
+          <figure><img src="images/ziggureats/screen-statistics.webp" alt="User statistics screen" width="480" height="982" loading="lazy"><figcaption>User statistics.</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="cs-section reveal" id="results">
+        <h2>Results</h2>
+        <ul class="cs-list">
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">trophy</span><p>Won the final year prize for best dissertation project in the cohort</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">school</span><p>Final grade of 82%, an "outstanding distinction"</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">checklist</span><p>Met all 4 of the university's requirements</p></li>
+        </ul>
+      </section>
+
+      <!-- Reflections -->
+      <section class="cs-section reveal" id="reflections">
+        <h2>Reflections</h2>
+        <ul class="cs-list">
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">checklist</span><p>There was a lot of testing! The trick is balancing my own design calls with what users tell me.</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">groups</span><p>When the client's rules (here, the university's) clash with the research, find other ways to look after users.</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">co_present</span><p>To test it at the uni, I'd talk to the chancellor, environmentalists, dieticians, health specialists, and students from every faculty.</p></li>
+        </ul>
+        <nav class="cs-pager" aria-label="More projects">
+          <a class="prev duty" href="dutydeclared.html"><span class="cs-pager-dir">← Previous project</span><span class="cs-pager-name">DutyDeclared</span></a>
+        </nav>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p id="date"></p>
+    <p id="time"></p>
+  </footer>
+
+  <script>
+    // Competitor table: one face per cell, from each row's data-r
+    const faces = { g: ['sentiment_satisfied', 'Good'], f: ['sentiment_neutral', 'Fine'], p: ['sentiment_dissatisfied', 'Poor'], n: ['remove', 'None'] };
+    document.querySelectorAll('.crow[data-r]').forEach(row => {
+      row.dataset.r.split(' ').forEach(k => {
+        const [icon, label] = faces[k];
+        row.insertAdjacentHTML('beforeend', `<span role="cell" class="c-${k}"><span class="material-symbols-rounded" aria-hidden="true">${icon}</span><span class="sr">${label}</span></span>`);
+      });
+    });
+  </script>
+  <script src="site.js?v=3"></script>
+  <script>
+    // Side tab: mark the section you're reading
+    const links = [...document.querySelectorAll('.cs-toc a')];
+    const targets = links.map(a => document.querySelector(a.hash));
+    function spy() {
+      const line = innerHeight * 0.35;
+      let i = 0;
+      targets.forEach((t, n) => { if (t.getBoundingClientRect().top <= line) i = n; });
+      if (innerHeight + scrollY >= document.body.scrollHeight - 4) i = targets.length - 1;
+      links.forEach((a, n) => a.classList.toggle('active', n === i));
+    }
+    spy();
+    addEventListener('scroll', spy, { passive: true });
+    addEventListener('resize', spy);
+  </script>
+</body>
+</html>

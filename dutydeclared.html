@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DutyDeclared — Sophie</title>
+  <meta name="description" content="DutyDeclared: designing customs declaration software from scratch.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=calculate,emoji_events,forum,handshake,inventory_2,local_shipping,payments,person,support_agent,verified&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=24">
+</head>
+<body class="case duty">
+
+  <!-- Pencil texture used by the hand-drawn lines -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="pencil" x="-5%" y="-50%" width="110%" height="200%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="wobble" />
+      <feTurbulence type="fractalNoise" baseFrequency="1.8" numOctaves="1" seed="8" result="grain" />
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.25" result="grainAlpha" />
+      <feComposite in="wobble" in2="grainAlpha" operator="in" />
+    </filter>
+  </svg>
+
+  <!-- Top nav -->
+  <nav class="topnav" aria-label="Main">
+    <a href="index.html#home">Home</a><span class="pdot" aria-hidden="true"></span>
+    <a href="index.html#projects">Projects</a><span class="pdot" aria-hidden="true"></span>
+    <a href="index.html#about">About</a><span class="pdot" aria-hidden="true"></span>
+    <a href="#" target="_blank" rel="noopener">Resume<span class="arrow">↗</span></a>
+  </nav>
+
+  <div class="cs container">
+
+    <!-- Side tab: jump to each section -->
+    <aside class="cs-side" aria-label="Sections">
+      <a class="cs-back" href="index.html#projects">← All projects</a>
+      <ol class="cs-toc">
+        <li><a href="#overview"><span class="pdot" aria-hidden="true"></span>Overview</a></li>
+        <li><a href="#context"><span class="pdot" aria-hidden="true"></span>Context</a></li>
+        <li><a href="#needs"><span class="pdot" aria-hidden="true"></span>User needs</a></li>
+        <li><a href="#flows"><span class="pdot" aria-hidden="true"></span>Sitemaps &amp; flows</a></li>
+        <li><a href="#wireframes"><span class="pdot" aria-hidden="true"></span>Wireframes</a></li>
+        <li><a href="#final"><span class="pdot" aria-hidden="true"></span>Final product</a></li>
+        <li><a href="#results"><span class="pdot" aria-hidden="true"></span>Results</a></li>
+        <li><a href="#reflections"><span class="pdot" aria-hidden="true"></span>Reflections</a></li>
+      </ol>
+    </aside>
+
+    <main class="cs-main">
+
+      <!-- Hero -->
+      <header class="cs-hero" id="overview">
+        <img class="cs-logo" src="images/dutydeclared/logo.png" alt="DutyDeclared" width="600" height="100">
+        <h1>Customs declaration software, designed from scratch.</h1>
+
+        <div class="cs-shot sketch">
+          <img src="images/dutydeclared/mockup.webp" alt="The platform open on a laptop: a dashboard with new messages, recent declarations, tasks, and a button to start a new declaration" width="1530" height="1299">
+        </div>
+
+        <dl class="cs-meta wide">
+          <div><dt>Role</dt><dd>Sole product designer</dd></div>
+          <div><dt>Team</dt><dd>Just me on design</dd></div>
+          <div><dt>Timeline</dt><dd>2024 (2 months)</dd></div>
+          <div><dt>Company</dt><dd>DutyDeclared (then called Vinocrata)</dd></div>
+        </dl>
+
+        <div class="cs-overview">
+          <div>
+            <p class="cs-label">TL;DR</p>
+            <p>There was no design when I joined Vinocrata, now DutyDeclared. As the only designer, I worked out what users needed, mapped the sitemap and flows, wireframed, and designed the whole platform. It's now HMRC-recognised, award-winning, and has two big clients.</p>
+          </div>
+        </div>
+      </header>
+
+      <!-- 01 Context -->
+      <section class="cs-section reveal" id="context">
+        <p class="cs-label">01 Context</p>
+        <h2>Customs is complicated</h2>
+        <p>It started with wine: Portuguese vineyards selling to UK clients, with a third party doing the customs paperwork. One shipment meant a long chain of steps across three parties and two customs systems, mostly done by hand over email.</p>
+        <p>The goal: one place to make a declaration, share documents, talk to your agent and see where things are.</p>
+      </section>
+
+      <!-- 02 User needs -->
+      <section class="cs-section reveal" id="needs">
+        <p class="cs-label">02 User needs</p>
+        <h2>What users needed to do</h2>
+        <p>Before any screens, I wrote a step-by-step guide to exporting wine from Portugal to the UK: each step, the data it needs, and who's responsible. From that, I pulled out what the platform had to do.</p>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/dutydeclared/export-guide.webp" alt="A step-by-step guide to exporting wine from Portugal to the UK, with highlighted responsibilities and data for each party, and a sticky note of goals" width="1600" height="472" loading="lazy"></div>
+          <figcaption>The export guide, with my goals on the sticky note.</figcaption>
+        </figure>
+        <ul class="cs-list cs-after">
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">forum</span><p>Manage client communication</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">inventory_2</span><p>Gather info about the goods</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">calculate</span><p>Calculate VAT and duties</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">support_agent</span><p>Talk to agents</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">local_shipping</span><p>Send info to the haulage company</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">payments</span><p>Handle payments</p></li>
+        </ul>
+      </section>
+
+      <!-- 03 Sitemaps & flows -->
+      <section class="cs-section reveal" id="flows">
+        <p class="cs-label">03 Sitemaps &amp; user flows</p>
+        <h2>Mapping the platform</h2>
+        <p>Next, I mapped out how it all fits together.</p>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/dutydeclared/sitemap.webp" alt="Sitemap: sign up, email verification, document upload and verification, then login and a dashboard branching into Archive, Imports/Exports, My Business, Declarations, Support Center and Settings" width="1600" height="902" loading="lazy"></div>
+          <figcaption>The sitemap.</figcaption>
+        </figure>
+        <p>Then how a declaration moves through it, for the vineyard and the agent.</p>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/dutydeclared/declaration-flows.webp" alt="Two declaration flows. Vineyard: onboarding, make a declaration, pre-export details, send to third parties, receive confirmation, track on the dashboard. Agent: onboarding, receive pre-export details, add extra details, create and submit the export declaration" width="1600" height="938" loading="lazy"></div>
+          <figcaption>Declaration flows.</figcaption>
+        </figure>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/dutydeclared/journey.webp" alt="Sticky notes mapping the customer journey from logging in to the declaration being assigned to an agent, with notes on extracting data from documents and matching commodity codes" width="1600" height="774" loading="lazy"></div>
+          <figcaption>Going through the journey with the team, and marking what the software could do for users, like reading invoices.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 04 Wireframes -->
+      <section class="cs-section reveal" id="wireframes">
+        <p class="cs-label">04 Wireframes</p>
+        <h2>From flows to screens</h2>
+        <p>I turned the flows into wireframes and used them in meetings to agree on what we needed.</p>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/dutydeclared/wireframe-login.webp" alt="Wireframe of the login screen, with a customer quote on the right" width="1440" height="1024" loading="lazy"></div>
+        </figure>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/dutydeclared/wireframe-overview.webp" alt="Wireframe of the overview: new notifications, draft and in-progress declarations, and unread messages" width="1440" height="1024" loading="lazy"></div>
+          <figcaption>Login and overview wireframes.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 05 Final product -->
+      <section class="cs-section reveal" id="final">
+        <p class="cs-label">05 Final product</p>
+        <h2>One place for every declaration</h2>
+        <p>Each declaration keeps its details, documents, messages and VAT and duty calculators in one place.</p>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/dutydeclared/declarations.webp" alt="Your Declarations: ongoing declarations, and one declaration open with its details, assigned agent, importer and exporter, uploaded documents, messages, and VAT and excise duty calculators" width="1440" height="1582" loading="lazy"></div>
+        </figure>
+        <figure>
+          <div class="cs-shot sketch"><img src="images/dutydeclared/documents.webp" alt="Your Documents: delivery documents, commercial invoices and other documents, each linked to a declaration, with agent uploads and comments" width="1440" height="1024" loading="lazy"></div>
+          <figcaption>Documents, each linked to a declaration.</figcaption>
+        </figure>
+        <p>Adding products and documents is a few short steps. Upload an invoice and it finds the products and suggests commodity codes for you to check.</p>
+        <div class="cs-pair">
+            <figure>
+              <div class="cs-shot sketch"><img src="images/dutydeclared/add-products.webp" alt="Add New Products: upload documents, then review the two products found in them with their commodity codes, or search or add codes manually" width="1440" height="1587" loading="lazy"></div>
+              <figcaption>Adding products.</figcaption>
+            </figure>
+            <figure>
+              <div class="cs-shot sketch"><img src="images/dutydeclared/add-documents.webp" alt="Add New Documents: separate upload areas for commercial invoices and delivery documents" width="1440" height="1024" loading="lazy"></div>
+              <figcaption>Adding documents.</figcaption>
+            </figure>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="cs-section reveal" id="results">
+        <h2>Results</h2>
+        <p>It's kept growing since.</p>
+        <ul class="cs-list">
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">verified</span><p>Recognised by HMRC</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span><p>Won at the Tolley’s Taxation Awards</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">handshake</span><p>Two big clients</p></li>
+        </ul>
+      </section>
+
+      <!-- Reflections -->
+      <section class="cs-section reveal" id="reflections">
+        <h2>Reflections</h2>
+        <ul class="cs-list">
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">person</span><p>As the only designer, I made every call myself, from the first sitemap to the final screens.</p></li>
+          <li class="entry"><span class="material-symbols-rounded" aria-hidden="true">forum</span><p>A lot of it happened in meetings: figuring out what the team needed, then going away and designing it.</p></li>
+        </ul>
+        <nav class="cs-pager" aria-label="More projects">
+          <a class="prev drafty" href="draftana.html"><span class="cs-pager-dir">← Previous project</span><span class="cs-pager-name">Draftana</span></a>
+          <a class="next ziggy" href="ziggureats.html"><span class="cs-pager-dir">Next project →</span><span class="cs-pager-name">Ziggureats</span></a>
+        </nav>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p id="date"></p>
+    <p id="time"></p>
+  </footer>
+
+  <script src="site.js?v=3"></script>
+  <script>
+    // Side tab: mark the section you're reading
+    const links = [...document.querySelectorAll('.cs-toc a')];
+    const targets = links.map(a => document.querySelector(a.hash));
+    function spy() {
+      const line = innerHeight * 0.35;
+      let i = 0;
+      targets.forEach((t, n) => { if (t.getBoundingClientRect().top <= line) i = n; });
+      if (innerHeight + scrollY >= document.body.scrollHeight - 4) i = targets.length - 1;
+      links.forEach((a, n) => a.classList.toggle('active', n === i));
+    }
+    spy();
+    addEventListener('scroll', spy, { passive: true });
+    addEventListener('resize', spy);
+  </script>
+</body>
+</html>
